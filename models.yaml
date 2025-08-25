@@ -1,0 +1,16 @@
+embedding_models:
+  - name: "llama3.3-70b-instruct"
+    status: "active"
+  - name: "llama3.1-70b-instruct"
+    status: "active"
+  - name: "text-embedding-v4"
+    status: "active"
+chat_models:
+  - name: "qwen-turbo-latest"
+    status: "active"
+  - name: "deepseek-v3"
+    status: "active"
+  - name: "qwen-plus-2025-07-28"
+    status: "active"
+  - name: "qwen3-235b-a22b-instruct-2507"
+    status: "active"

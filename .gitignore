@@ -1,0 +1,18 @@
+*/.idea
+*.code-workspace
+*.log
+
+# 忽略向量数据库相关文件
+*.txt
+*.bin
+*.pyc
+*.sqlite3
+*.DS_Store
+*.json
+
+# 忽略配置变量
+*.env
+.clinerules
+
+# 忽略对话缓存文件
+session_*.md
